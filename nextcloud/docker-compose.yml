@@ -47,7 +47,7 @@ services:
       system_internal:
 
   cron:
-    image: nextcloud:35.0-apache@sha256:ee0759d369c9d3ecefb5255b0150dd5695abef7bbd13703a3588fabe78012d8a
+    image: nextcloud:35.0-apache@sha256:a588aa5353703b44106a6129adaaf7bf22521b7a4754f9f529b3228d6aa390c5
     restart: unless-stopped
     env_file:
       - ".env"
