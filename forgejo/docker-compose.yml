@@ -77,6 +77,7 @@ services:
     volumes:
       - ./config.enc.js:/config.js:ro
       - ${BASEPATH}/${COMPOSE_PROJECT_NAME}/renovate:/data
+      - ${BASEPATH}/${COMPOSE_PROJECT_NAME}/renovate-cache:/tmp/renovate
     networks:
       default:
     restart: no # Required for doco-cd job schedules
