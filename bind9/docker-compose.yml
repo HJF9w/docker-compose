@@ -6,9 +6,9 @@ services:
       - TZ=Europe/Berlin
     volumes:
       - "./.config:/etc/bind"
-      - "./.cache:/var/cache/bind"
-      - "./.records:/var/lib/bind"
-      - "./.log:/var/log"
+      - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/cache:/var/cache/bind"
+      - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/records:/var/lib/bind"
+      - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/log:/var/log"
     restart: always
     networks:
       system_mac_vlan:
