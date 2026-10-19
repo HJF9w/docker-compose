@@ -10,6 +10,8 @@ services:
       - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/records:/var/lib/bind"
       - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/log:/var/log"
     restart: always
+    tmpfs:
+      - "/run/named"
     networks:
       system_mac_vlan:
         ipv4_address: "${EXT_IPV4}"
