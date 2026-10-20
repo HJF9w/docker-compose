@@ -20,8 +20,8 @@ services:
       SELF_UPDATE_ENABLED: true
       SELF_UPDATE_STRATEGY: applier
       POLL_CONFIG: |
-        - url: "https://github.com/HJF9w/docker-bookstack.git"
-          interval: 900
+        - url: "ssh://git@git.ioui.eu/IOUI/docker-bookstack.git"
+          interval: 360
           reference: master
         - url: "ssh://git@git.ioui.eu/IOUI/docker-compose.git"
           interval: 360
