@@ -1,6 +1,6 @@
 services:
   app:
-    image: 'ubuntu/bind9:9.20-26.04_stable'
+    image: 'ubuntu/bind9:9.20-26.04_stable@sha256:e40eeccfc28f26a6b3d70b389159449a50a9b822fe235d794b2c0d6a8f563c65'
     environment:
       - TZ=Europe/Berlin
     volumes:
