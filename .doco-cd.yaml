@@ -61,6 +61,7 @@ environment:
 ---
 name: "esptls"
 working_dir: "esptls/"
+destroy: true ## not needed anymore
 compose_files:
   - docker-compose.yml
 build:
@@ -266,6 +267,7 @@ environment:
 ---
 name: "weather-notify"
 working_dir: "weather-notify"
+destroy: true # not required anymore
 compose_files:
   - docker-compose.yml
 timeout: 600
@@ -279,6 +281,7 @@ environment:
 ---
 name: "tl-conv"
 working_dir: "tl-conv"
+destroy: true # not required anymore
 compose_files:
   - docker-compose.yml
 timeout: 600
