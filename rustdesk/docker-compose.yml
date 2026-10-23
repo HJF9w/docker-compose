@@ -13,8 +13,10 @@ services:
       - ./id_ed25519.pub.enc:/root/id_ed25519.pub
     ports:
       ##- 21114:21114 # Only in Pro Version
-      - 21115:21115 #used for the NAT type test
-      - 21116:21116 #ID registration+heartbeat and for TCP hole punching+connection service
+      - 21115:21115/tcp #used for the NAT type test
+      - 21116:21116/tcp #ID registration+heartbeat and for TCP hole punching+connection service
+      - 21115:21115/udp #used for the NAT type test
+      - 21116:21116/udp #ID registration+heartbeat and for TCP hole punching+connection service
       ##- 21118:21118 #WebSocket for the Web Client (don't expose if not used)
     depends_on:
       - hbbr
@@ -27,7 +29,8 @@ services:
       - "secrets.enc.env"
       - ".env"
     ports:
-      - 21117:21117 #Relay service
+      - 21117:21117/tcp #Relay service
+      - 21117:21117/udp #Relay service
       ##- 21119:21119 #WebSocket for the Web Client (don't expose if not used)
     volumes:
       - ${BASEPATH}/${COMPOSE_PROJECT_NAME}/data:/root
