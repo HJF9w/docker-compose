@@ -71,7 +71,7 @@ services:
     command: 'forgejo-runner daemon --config runner-config.yml'
 
   renovate:
-    image: ghcr.io/renovatebot/renovate:44.181.12@sha256:5164b93fea95e0e80c4ef059cd748002a920922463ad8cc752f350f0ad41a583
+    image: ghcr.io/renovatebot/renovate:44.182.2@sha256:a3bb448e88ac8517754beccbde3a5621e41eced3f3e4e61c1f6db0ced2affb37
     environment:
       RENOVATE_CONFIG_FILE: /config.js
     volumes:
