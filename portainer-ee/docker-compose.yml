@@ -19,7 +19,7 @@ services:
       system_internal:
 
   agent:
-    image: 'portainer/agent:2.45.3-alpine@sha256:68d58b68690790b8782a6d0021f7ec47b46b59693b31affd8a1f197737a512d6'
+    image: 'portainer/agent:3.0.0-alpine@sha256:477ea01e8cd1354a231e1d5c8c6c28e9e0f6b85c49ca7b8442b27717c5dd0b6d'
     env_file:
       - ".env"
       - "secrets.enc.env"
