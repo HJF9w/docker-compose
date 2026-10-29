@@ -1,7 +1,7 @@
 version: '3'
 services:
   app:
-    image: 'searxng/searxng@sha256:23482d8ecf7ddf66029479468ea04c1bb11d2b65785a17a7e629e2ffd13296ca'
+    image: 'searxng/searxng@sha256:dc2f7ed8a215b2f8244eaed083acdd50406f0de18bf43410cc460a4b511b7424'
     restart: unless-stopped
     environment:
       - 'BASE_URL=https://searx.ioui.eu'
