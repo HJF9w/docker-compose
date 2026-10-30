@@ -33,6 +33,7 @@ services:
     networks:
       - default
     volumes:
+      - "./zz-forgejo.cnf:/etc/mysql/conf.d/zz-forgejo.cnf:ro"
       - ${BASEPATH}/${COMPOSE_PROJECT_NAME}/mysql:/var/lib/mysql
 
   redis:
