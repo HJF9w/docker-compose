@@ -1,7 +1,7 @@
 ---
 services:
   app:
-    image: forgejo.ioui.eu/ioui/goodweathernotify:0.3.0@sha256:720b6e140e0dadeb2a0f2f231b82cc6e6698e585e302b73e69bd67ee6b55bd13
+    image: forgejo.ioui.eu/ioui/goodweathernotify:0.5.1@sha256:90e6c7b9350ad927fff39e6fab1cd937165d75554aa8a581c78b383154a469fb
     restart: unless-stopped
     env_file:
       - ".env"
@@ -23,7 +23,7 @@ services:
     logging:
       driver: "json-file"
       options:
-        max-size: "10m"
+        max-size: "5m"
         max-file: "3"
 
 networks:
