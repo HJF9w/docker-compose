@@ -1,4 +1,4 @@
-FROM caddy:2.11-builder-alpine@sha256:e42a64b3bc70aa3a1387bde85b930e507a378fecae5852d5bfde9dcd37d0b999 AS builder
+FROM caddy:2.11-builder-alpine@sha256:3dbe908afe8ecb4f5505a80153c8de0fecd1b14d560798a6955c5cf115951561 AS builder
 
 RUN xcaddy build \
 	--with github.com/caddy-dns/hetzner/v2
