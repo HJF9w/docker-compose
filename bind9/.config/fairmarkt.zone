@@ -3,7 +3,7 @@ $TTL 5m
 $ORIGIN fairmarkt.
 
 @       IN      SOA     ns.fairmarkt. admin.fairmarkt. (
-                                2026100912     ; serial
+                                2026111915     ; serial
                                 12h            ; refresh 12h
                                 15m            ; retry 15m
                                 1w             ; expire 3w
@@ -15,7 +15,22 @@ ns              IN      A       192.168.178.221
 ; -- catch all
 *               IN      A       192.168.178.222
 
-; -- add your DNS Records
+; -- HOSTS
+produktesync-01.prd	IN	A	192.168.178.128
+ssh-01.prd		IN	A	192.168.178.90
+backup-01.prd		IN	A	192.168.178.5
+monitoring-01.prd	IN	A	192.168.178.6
+osstaging-01.dev	IN	A	192.168.178.7
+freenas-01.prd		IN	A	192.168.178.79
+cctv-01.prd		IN	A	192.168.178.25
+docker-01.prd		IN	A	192.168.178.131
+kioskmon-01.prd		IN	A	192.168.178.56
+os-01.prd		IN	A	10.0.1.1
+pve-01.prd		IN	A	192.168.178.10
+
+; Foodsoft
+coop            IN      A       192.168.178.222
+
 ; freenas
 freenas		IN	A	192.168.178.222
 nas		IN	CNAME	freenas
