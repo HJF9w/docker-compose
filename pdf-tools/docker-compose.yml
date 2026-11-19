@@ -1,7 +1,7 @@
 ---
 services:
   app:
-    image: "stirlingtools/stirling-pdf:3.3.0-fat@sha256:c91c53c8cdb68a230e3d710538a2bbcefcd4f6a32d4aa8f93fb1fc726141d5ad"
+    image: "stirlingtools/stirling-pdf:3.4.0-fat@sha256:0bc9e784a2345acecb3f5cbc52b3fc331427be45c98e6f5455bb20273374ba5d"
     volumes:
       - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/trainingData:/usr/share/tesseract-ocr/4.00/tessdata" #Required for extra OCR languages
       - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/extraConfigs:/configs"
