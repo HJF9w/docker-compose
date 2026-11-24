@@ -25,7 +25,7 @@ services:
       default:
 
   app:
-    image: nextcloud:35.0.3-apache@sha256:8a7a65b8bae82a79568fec2ed9cf3e374a1944eda2a22ebe130d79463336fee3
+    image: nextcloud:35.0.3-apache@sha256:ef4051dda95f3924833d19e8a90e5c1ebd1170548f1de75cab1e18aa422089c4
     restart: unless-stopped
     volumes:
       - ${BASEPATH}/${COMPOSE_PROJECT_NAME}/app:/var/www/html
