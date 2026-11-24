@@ -134,16 +134,14 @@ def parse_fam_lange(soup):
 
 def parse_pegelonline(soup):
     data = {}
-    out_el = soup.find("td", string=re.compile(r"Abfluss"))
-    if not out_el:
-        raise ValueError("Abfluss element not found")
-    data["water_outflow"] = re.sub(r'[^\d\.-]', '', out_el.find_next_sibling("td").text).rstrip('-')
-
-    lvl_el = soup.find("td", string=re.compile(r"Wasserstand"))
-    if not lvl_el:
-        raise ValueError("Wasserstand element not found")
-    data["water_level"] = re.sub(r'[^\d\.-]', '', lvl_el.find_next_sibling("td").text).rstrip('-')
-
+    for key, param, label in (("water_outflow", "Q", "Abfluss"), ("water_level", "W", "Wasserstand")):
+        el = soup.find(attrs={"data-testid": f"letzter-messwert-{param}"})
+        if not el:
+            raise ValueError(f"{label} value (letzter-messwert-{param}) not found")
+        m = re.search(r"-?\d+(?:[.,]\d+)?", el.get_text())
+        if not m:
+            raise ValueError(f"{label} value not numeric: {el.get_text()[:100]!r}")
+        data[key] = m.group(0).replace(",", ".")
     return data
 
 def parse_solar(soup):
