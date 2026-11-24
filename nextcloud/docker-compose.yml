@@ -11,7 +11,7 @@ services:
       default:
 
   redis:
-    image: redis:8.10-alpine3.23@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3
+    image: redis:8.12-alpine3.23@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     restart: unless-stopped
     command: /bin/sh -c 'exec redis-server --requirepass "$$REDIS_HOST_PASSWORD"'
     env_file:
@@ -25,7 +25,7 @@ services:
       default:
 
   app:
-    image: nextcloud:35.0.3-apache@sha256:8a7a65b8bae82a79568fec2ed9cf3e374a1944eda2a22ebe130d79463336fee3
+    image: nextcloud:35.0.3-apache@sha256:ef4051dda95f3924833d19e8a90e5c1ebd1170548f1de75cab1e18aa422089c4
     restart: unless-stopped
     volumes:
       - ${BASEPATH}/${COMPOSE_PROJECT_NAME}/app:/var/www/html
@@ -47,7 +47,7 @@ services:
       system_internal:
 
   cron:
-    image: nextcloud:35.0-apache@sha256:8041f24690c5631da46d2391e1fd7efcde95c6cf08695047f3dd7ce7783934b4
+    image: nextcloud:35.0-apache@sha256:098118e7c93e6a3d15452fe3c0abb3400ac33f43fc037e661627dcea871ba286
     restart: unless-stopped
     env_file:
       - ".env"
