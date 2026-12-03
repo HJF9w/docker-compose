@@ -1,3 +1,13 @@
+name: "afterglow"
+working_dir: "afterglow/"
+compose_files:
+  - docker-compose.yml
+timeout: 300
+environment:
+  BASEPATH: /data
+  TZ: Europe/Brussels
+
+---
 name: "bind"
 working_dir: "bind9/"
 compose_files:
