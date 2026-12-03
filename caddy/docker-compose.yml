@@ -24,6 +24,7 @@ services:
       to_adsb:
       to_forgejo:
       to_goodweathernotify:
+      to_afterglow:
 
 networks:
   system_internal:
@@ -33,4 +34,5 @@ networks:
   to_adsb:
   to_forgejo:
   to_goodweathernotify:
+  to_afterglow:
 

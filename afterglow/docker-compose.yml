@@ -1,0 +1,26 @@
+---
+services:
+  app:
+    image: forgejo.ioui.eu/ioui/afterglow:0.2.0@sha256:f4e20e16c3cb8507a5d6e2a68922fa714df137fab49e36ce85dc469742a0a4a8
+    restart: unless-stopped
+    environment:
+      TZ: "Europe/Brussels"
+    user: "1000:1000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - "no-new-privileges:true"
+    cap_drop:
+      - ALL
+    networks:
+      caddy_to_afterglow:
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "5m"
+        max-file: "3"
+
+networks:
+  caddy_to_afterglow:
+    external: true

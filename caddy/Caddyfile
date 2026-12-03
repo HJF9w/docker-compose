@@ -30,7 +30,11 @@
         @twitch    		host twitch.ioui.eu
         @vaultwarden   		host vaultwarden.ioui.eu
         @vikunja                host vikunja.ioui.eu
+	@afterglow		host afterglow.ioui.eu
 
+        handle @afterglow {
+		reverse_proxy afterglow-app-1:8080
+	}
         handle @bookstack     	{
 		reverse_proxy bookstack-app-1:8080
 	}
