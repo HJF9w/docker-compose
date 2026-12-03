@@ -6,9 +6,6 @@ services:
     environment:
       TZ: "Europe/Brussels"
     user: "1000:1000"
-    read_only: true
-    tmpfs:
-      - /tmp
     security_opt:
       - "no-new-privileges:true"
     cap_drop:
