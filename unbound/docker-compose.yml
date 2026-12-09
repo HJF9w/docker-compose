@@ -1,6 +1,7 @@
 services:
   app:
     build: .
+    image: unbound:20261209
     restart: always
     env_file:
       - ".env"
