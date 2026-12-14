@@ -25,7 +25,7 @@ services:
           reference: master
         - url: "ssh://git@git.ioui.eu/IOUI/docker-compose.git"
           interval: 360
-          reference: opal
+          reference: dock-03.prd
     volumes:
       - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/data:/data"
       - "/var/run/docker.sock:/var/run/docker.sock"
