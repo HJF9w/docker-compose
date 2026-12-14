@@ -1,6 +1,6 @@
 services:
   app:
-    image: codeberg.org/forgejo/forgejo:17.0.2@sha256:879f4f10a98e3e167b32cde5f7ae3af0163d50bfacf567559a27a0e95a95670c
+    image: codeberg.org/forgejo/forgejo:17.0.3@sha256:7bf5cf75fd7041545a81f44581a2cc4683d8ecd71e9600c95cdc9294185306b8
     env_file:
       - "secrets.enc.env"
       - ".env"
@@ -72,7 +72,7 @@ services:
     command: 'forgejo-runner daemon --config runner-config.yml'
 
   renovate:
-    image: ghcr.io/renovatebot/renovate:45.24.5@sha256:7b3a6f51331bbb24196f26effbf7b046ae2ac8672394b16209dc6b0eca153527
+    image: ghcr.io/renovatebot/renovate:45.32.5@sha256:96a5f517a981449ae2096c5c773056b333909859c26de77a5231af22511254ec
     environment:
       RENOVATE_CONFIG_FILE: /config.js
     volumes:

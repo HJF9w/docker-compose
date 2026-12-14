@@ -1,6 +1,6 @@
 services:
   app:
-    image: "portainer/portainer-ee:3.1.0@sha256:8fd951c7f9cc63d9cfa953f2127eacbe5a0ac1b2ec5f62a79cddcbcfb1674b5d"            ## opal is using the normal version, not alpine. last time I checkt you can't just switch between them.
+    image: "portainer/portainer-ee:3.2.0@sha256:8d06e3afac5dc980db9bca9386cf80eeea191dd4a199f1d97b6ded5e6a067db1"            ## opal is using the normal version, not alpine. last time I checkt you can't just switch between them.
     restart: always
     #ports:
     #  - "8000:8000"
@@ -19,7 +19,7 @@ services:
       system_internal:
 
   agent:
-    image: 'portainer/agent:3.1.0-alpine@sha256:9be7351d0da45a71748059a4616379bd4b2fcd595419c506bbf3917ce5194063'
+    image: 'portainer/agent:3.2.0-alpine@sha256:aac1239a4ee00252126e804d30292f16422a045423ec0377578c2e1ee56d8a63'
     env_file:
       - ".env"
       - "secrets.enc.env"
