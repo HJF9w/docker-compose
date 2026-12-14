@@ -9,10 +9,6 @@ services:
  #      - "3001:3001"
     hostname: kuma.ioui.eu
     restart: always
-    logging:
-      options:
-        max-size: "10M"
-        max-file: "3"
     env_file:
       - ".env"
       - "secrets.enc.env"
@@ -24,10 +20,6 @@ services:
   mariadb:
     image: "mariadb:12.3.4-noble@sha256:7a6c5d2070f93bb2b233ca818e46dc5ae2f25dd655f794e5216e36dba2d114a3"
     restart: always
-    logging:
-      options:
-        max-size: "10M"
-        max-file: "3"
     env_file:
       - ".env"
       - "secrets.enc.env"

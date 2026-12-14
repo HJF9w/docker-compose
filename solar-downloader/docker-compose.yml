@@ -16,8 +16,3 @@ services:
     volumes:
       - "${BASEPATH}/${COMPOSE_PROJECT_NAME}/images:/data"
       #- "./logs:/var/log/solar"
-    logging:
-      driver: "json-file"
-      options:
-        max-size: "5m"
-        max-file: "3"
